@@ -263,6 +263,24 @@ ul, ol { margin: 0; padding: 0; }
 .edu p { color: var(--text-muted); }
 .edu-meta { display: flex; align-items: center; gap: 12px; font-family: var(--font-mono); font-size: 14px; color: var(--text-muted); }
 .pill { padding: 5px 12px; border-radius: 999px; color: var(--chip-text); background: var(--chip-bg); }
+.edu + .edu { margin-top: 16px; }
+.edu-meta { flex-wrap: wrap; }
+.edu-meta span { white-space: nowrap; }
+
+/* Publications */
+.pubs { list-style: none; display: grid; gap: 16px; }
+.pub h3 { font-size: 1.1rem; font-weight: 700; line-height: 1.35; }
+.pub h3 a { color: var(--text); }
+.pub h3 a:hover { color: var(--accent); }
+.pub .ext { color: var(--accent); }
+.pub-venue { margin-top: 8px; font-family: var(--font-mono); font-size: 13.5px; color: var(--accent); }
+.pub p:last-child { margin-top: 8px; color: var(--text-muted); font-size: 15px; }
+.pub:hover { border-color: var(--border-strong); }
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
 
 /* Contact */
 .contact { padding-bottom: 96px; }
@@ -293,7 +311,8 @@ ul, ol { margin: 0; padding: 0; }
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
-@media (max-width: 760px) {
+/* Nav collapses earlier than the rest of the layout so all seven links never overflow */
+@media (max-width: 900px) {
   .nav-toggle { display: flex; }
   .nav-links {
     position: absolute; top: 68px; left: 0; right: 0;
@@ -304,6 +323,9 @@ ul, ol { margin: 0; padding: 0; }
   .nav-links.open { display: flex; }
   .nav-links a { padding: 12px; font-size: 16px; }
   .theme-toggle { margin: 8px 0 0 12px; }
+}
+
+@media (max-width: 760px) {
   .brand-name { display: none; }
 
   .hero { padding-top: 64px; }
