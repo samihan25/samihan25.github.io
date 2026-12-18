@@ -297,7 +297,7 @@ ul, ol { margin: 0; padding: 0; }
 
 /* Footer */
 .site-footer { border-top: 1px solid var(--border); padding: 28px 0; font-size: 14px; color: var(--text-muted); }
-.footer-inner { display: flex; justify-content: space-between; align-items: center; }
+.footer-inner { display: flex; justify-content: flex-end; align-items: center; }
 .site-footer a { color: var(--text-muted); }
 .site-footer a:hover { color: var(--accent); }
 

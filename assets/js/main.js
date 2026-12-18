@@ -31,9 +31,6 @@
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 
-  // Footer year
-  document.getElementById('year').textContent = new Date().getFullYear();
-
   if (!('IntersectionObserver' in window)) return;
 
   // Reveal on scroll
